@@ -2,7 +2,7 @@
   "dataVersion": "2026.12.22-17.23",
   "releaseNotes": {
     "title": "New Master Tier Season!",
-    "description": "Updated season boosts and added Tier 5 raids 41-50"
+    "description": "Updated season boosts, new equipment set, clan tech tree, and Tier 5 raids 41-50."
   },
   "csvData": {
     "baseUrl": "https://nrpriore.github.io/tt2-raid-data-test/v4/data/",
