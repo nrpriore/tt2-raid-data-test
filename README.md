@@ -22,6 +22,30 @@ Each file contains delimited data that is parsed by the simulator.
 - `RaidResearch.txt`
 - `TitanResearch.txt`
 - `GemstoneResearch.txt`
+- `ClanTech.txt`
+
+### GameHive CSV source mapping
+
+Upstream CSVs are mirrored here:
+- Folder: https://github.com/rawrzcookie/TT2_CSV/tree/main/csv
+- Raw file URL: `https://raw.githubusercontent.com/rawrzcookie/TT2_CSV/main/csv/<GameHiveFile>`
+
+| GameHive CSV | Local file |
+| --- | --- |
+| `RaidAreaInfo.csv` | `Area.txt` |
+| `RaidEnemyInfo.csv` | `Enemy.txt` |
+| `RaidLevelInfo.csv` + `RaidMasterTierLevelInfo.csv` | `Level.txt` |
+| `RaidSkillInfo.csv` | `Skill.txt` |
+| `TitanResearchInfo.csv` | `TitanResearch.txt` |
+| `RaidResearchInfo.csv` | `RaidResearch.txt` |
+| `GemstoneResearchInfo.csv` | `GemstoneResearch.txt` |
+| `ClanTechID_ClanPower.csv` | `ClanTech.txt` |
+
+`Level.txt` is `RaidLevelInfo.csv` followed by `RaidMasterTierLevelInfo.csv` with the second file's header omitted.
+
+Before comparing or saving, convert CRLF to LF and strip trailing whitespace from each line. Local files are stored without a trailing newline.
+
+To check for updates, download the GameHive files above, apply this mapping, then diff the result against the current schema folder (`vN/data/`).
 
 ---
 

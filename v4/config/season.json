@@ -1,0 +1,7 @@
+{
+  "boosts": [
+    { "cardId": 14, "levelBonus": 20 },
+    { "cardId": 43, "levelBonus": 20 },
+    { "cardId": 24, "levelBonus": 10 }
+  ]
+}

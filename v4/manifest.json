@@ -1,0 +1,26 @@
+{
+  "dataVersion": "2026.12.22-17.23",
+  "releaseNotes": {
+    "title": "New Master Tier Season!",
+    "description": "Updated season boosts and added Tier 5 raids 41-50"
+  },
+  "csvData": {
+    "baseUrl": "https://nrpriore.github.io/tt2-raid-data-test/v4/data/",
+    "files": {
+      "Enemy.txt": "sha256:9d26aa3732122811547bee796e00bf682e18d48ce4afe8ed23e080b07ca37ffc",
+      "RaidResearch.txt": "sha256:c845df39674ef3c0ac821d1200bcb8f173683b3e1b223a5b1731b2130fe9204e",
+      "GemstoneResearch.txt": "sha256:0dc3bf5918c9619fff512fb8cb3b687c5f556011de42233766ed84560edd94b7",
+      "TitanResearch.txt": "sha256:aa071ecd5de6889ba34bacd93d1b0f71b6f5aa787ca838ccc4fe4de0d7c80073",
+      "ClanTech.txt": "sha256:b4f90f6e024e837cf089d87b76f822a86642994f4e6c84a6917cdd2b3ed00875",
+      "Skill.txt": "sha256:c0448b4e11d609e7dbaaa7cb6b09f16bbbfaa7883eabad9382dca5a606e3fa4e",
+      "Area.txt": "sha256:e97fa2d2f2694a458c79e18dddc9895a176f5e12257970db6ffef60fdc44f700",
+      "Level.txt": "sha256:59b8a207532390e7c7e771035e06b2df848449a1625840698c63e670f9f12afc"
+    }
+  },
+  "config": {
+    "baseUrl": "https://nrpriore.github.io/tt2-raid-data-test/v4/config/",
+    "files": {
+      "season.json": "sha256:f4462205546d563386ce77c8eba8e5a118f766bafcff6afe56987b2bda22484b"
+    }
+  }
+}
